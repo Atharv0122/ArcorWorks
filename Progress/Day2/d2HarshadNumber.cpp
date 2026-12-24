@@ -16,7 +16,7 @@ int main() {
         cout<<"Harshad Number";
     }
     else {
-        cout<<"Not Harshad Number";
+        cout<<"Not Harshad Number.";
     }
     return 0;
 }
