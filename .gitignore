@@ -1,7 +1,2 @@
 *.exe
-.vscode/
-CPP/
-Python/
 practice.cpp
-practice.py
-# Ignore compiled binaries
